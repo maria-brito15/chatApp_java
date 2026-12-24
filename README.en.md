@@ -48,4 +48,4 @@ ReceberMensagemHandler.java   # receives messages on the client
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)
